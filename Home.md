@@ -1,6 +1,6 @@
 Welcome to the DREditor wiki!
 
-# DREditor Installation Guide:
+# DREditor Installation Guide
 
 ### Cloning DREditor as Package in your Unity Project
 Before you can use DREditor, you need to add it as package.
